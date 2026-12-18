@@ -1,6 +1,6 @@
 # Checklist — Reactive Image
 
-Home: this repo (`reactive_image.py`). Legacy Node app: `legacy/` (reference only).
+Home: this repo (`reactive_image.py`). The old Node app (`legacy/`) was deleted 2026-12-18: its server.js was unused and a risk; it stays in git history if ever needed.
 
 ## Must keep
 
@@ -14,7 +14,7 @@ Home: this repo (`reactive_image.py`). Legacy Node app: `legacy/` (reference onl
 - [ ] Capture path is **Window Capture**, not a Webpage source.
 - [ ] `build.bat` still produces `ReactiveImage.exe`.
 - [ ] `start.bat` still runs from source.
-- [ ] Legacy Node folder stays archived. Do not mix its renderer into the native app “to add a browser preview”.
+- [ ] No Node / browser renderer comes back “to add a browser preview”; the native app is the only one.
 
 ## Drop risks
 
